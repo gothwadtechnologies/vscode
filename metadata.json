@@ -1,0 +1,5 @@
+{
+  "name": "CloudCode Editor",
+  "description": "A powerful VS Code-inspired web editor with support for HTML, CSS, and Java.",
+  "requestFramePermissions": []
+}
